@@ -43,7 +43,8 @@ signals. Each entry takes `name`, `path`, `base_branch`, and `importance`.
 
 ```bash
 cp -r evey-autonomy ~/.hermes/plugins/
-# restart gateway or start a new Hermes session
+hermes plugins enable evey-autonomy
+# then `hermes gateway stop`, or `hermes gateway restart` when the gateway runs as a service
 ```
 
 ## Disable noisy sources
